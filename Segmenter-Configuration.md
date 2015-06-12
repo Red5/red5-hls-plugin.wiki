@@ -25,6 +25,7 @@ Available properties
 * Video codec - codec to use for video output; normally libx264 will be available to provide h.264 encoding
 
 Additional information
+
 The segment directory property may be configured with a full path to where your segments will be written if you are using file-based segments. If the "%s" is present when this is parsed, it will be replaced with your applications directory.
 
 A full example application is included in the repo: https://github.com/Red5/red5-hls-plugin/tree/master/example
